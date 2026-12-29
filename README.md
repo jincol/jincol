@@ -24,3 +24,11 @@ Sistema web para reservar citas en un salón, con cuentas de usuario y panel de 
 <img src="./img/tec/mysql.svg" alt="MySQL" width="100"/>
 <img src="./img/tec/docker.svg" alt="Docker" width="100"/>
 </p>
+<p>
+<img src="./img/tec/mysql.svg" alt="MySQL" width="112"/>
+<img src="./img/tec/docker.svg" alt="Docker" width="112"/>
+<img src="./img/tec/linux.svg" alt="Linux" width="112"/>
+<img src="./img/tec/git.svg" alt="Git" width="112"/>
+<!--<img src="./img/tec/claude.svg" alt="Claude" width="112"/>-->
+<img src="./img/tec/agentes-ia.svg" alt="Agentes de IA" width="112"/>
+</p>
