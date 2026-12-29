@@ -21,7 +21,6 @@ Sistema web para reservar citas en un salón, con cuentas de usuario y panel de 
 <img src="./img/tec/php.svg" alt="PHP" width="100"/>
 <img src="./img/tec/laravel.svg" alt="Laravel" width="100"/>
 <img src="./img/tec/postgresql.svg" alt="PostgreSQL" width="100"/>
-<img src="./img/tec/mysql.svg" alt="MySQL" width="100"/>
 <img src="./img/tec/docker.svg" alt="Docker" width="100"/>
 </p>
 <p>
