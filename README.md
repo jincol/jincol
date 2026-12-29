@@ -1,6 +1,6 @@
 <p><img src="./img/portada.svg" alt="Colchajin. Ingeniero de sistemas, de principio a fin" width="100%"/></p>
 
-Soy Jin, Ingeniero de Sistemas. Desarrollo aplicaciones, junto con los servidores y las bases de datos que las hacen funcionar.
+Detrás de cada app sencilla hay mucho que no se ve. Esa es la parte que más disfruto.
 
 Checa: [LinkedIn](https://www.linkedin.com/in/jincolchado/).
 
