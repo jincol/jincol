@@ -2,7 +2,7 @@
 
 Detrás de cada app sencilla hay mucho que no se ve. Esa es la parte que más disfruto.
 
-Checa: [LinkedIn](https://www.linkedin.com/in/jincolchado/).
+Checa: [LinkedIn](https://www.linkedin.com/in/jincolchado/)
 
 ## Proyectos
 
